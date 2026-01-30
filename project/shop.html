@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique | Glowdia</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Montserrat:wght@300;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --glow-sage: #de9fca;
+            --glow-cream: #F2F2EE;
+            --glow-dark: #473b3b;
+            --glow-accent: #c2cbad;
+        }
+
+        body { 
+            background-color: var(--glow-cream) !important; 
+            font-family: 'Montserrat', sans-serif;
+            color: var(--glow-dark);
+            padding: 40px;
+            margin: 0;
+        }
+
+        .font-serif { font-family: 'Cormorant Garamond', serif; }
+
+        /* Header Section */
+        .shop-header {
+            margin-bottom: 50px;
+        }
+
+        .shop-header h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+        }
+
+        /* Filter Pills */
+        .filter-wrap {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 40px;
+            overflow-x: auto;
+            padding-bottom: 10px;
+        }
+
+        .filter-pill {
+            background: white;
+            border: 1px solid #b6b697;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-size: 13px;
+            cursor: pointer;
+            transition: 0.3s ease;
+            white-space: nowrap;
+            color: var(--glow-dark);
+            text-decoration: none;
+        }
+
+        .filter-pill.active, .filter-pill:hover {
+            background: var(--glow-sage);
+            color: white !important;
+            border-color: var(--glow-sage);
+        }
+
+        /* Product Grid & Cards */
+        .product-card {
+            background: white;
+            border-radius: 35px;
+            padding: 30px;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            position: relative;
+            border: none;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px rgba(107, 112, 92, 0.12);
+        }
+
+        .badge-new {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: var(--glow-cream);
+            color: var(--glow-sage);
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .product-img {
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            margin-bottom: 25px;
+            mix-blend-mode: multiply; /* Helps blend white-background images into the card */
+        }
+
+        .product-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        .product-sub {
+            font-size: 0.85rem;
+            color: #888;
+            margin-bottom: 20px;
+        }
+
+        .price {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--glow-sage);
+        }
+
+        .btn-cart {
+            background: var(--glow-dark);
+            color: white;
+            border: none;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.3s;
+        }
+
+        .btn-cart:hover {
+            background: var(--glow-sage);
+            transform: scale(1.1);
+        }
+
+        /* Responsive spacing */
+        @media (max-width: 768px) {
+            .shop-header h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container-fluid">
+        <header class="shop-header">
+            <h1 class="font-serif">The Boutique</h1>
+            <p class="text-muted">Explore our curated collection of botanical skincare rituals.</p>
+        </header>
+
+        <div class="filter-wrap">
+            <a href="#" class="filter-pill active">All Botanicals</a>
+            <a href="#" class="filter-pill">Facial Serums</a>
+            <a href="#" class="filter-pill">Cleansers</a>
+            <a href="#" class="filter-pill">Night Care</a>
+            <a href="#" class="filter-pill">Body Oils</a>
+        </div>
+
+        <div class="row g-4">
+            
+            <div class="col-sm-6 col-lg-4 col-xl-3">
+                <div class="product-card">
+                    <span class="badge-new">Organic</span>
+                    <img src="images/serum.jpg" alt="Serum" class="product-img">
+                    <div>
+                        <h5 class="product-name">Rose Glow Serum</h5>
+                        <p class="product-sub">Vitamin C + Rosehip Oil</p>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-auto">
+                        <span class="price">$48.00</span>
+                        <button class="btn-cart"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-4 col-xl-3">
+                <div class="product-card">
+                    <span class="badge-new">Best Seller</span>
+                    <img src="images/night-cream.jpg" alt="Cream" class="product-img">
+                    <div>
+                        <h5 class="product-name">Night Repair Cream</h5>
+                        <p class="product-sub">Retinol + Blueberry Extract</p>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-auto">
+                        <span class="price">$62.00</span>
+                        <button class="btn-cart"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-4 col-xl-3">
+                <div class="product-card">
+                    <img src="images/face-oil.jpg" alt="Oil" class="product-img">
+                    <div>
+                        <h5 class="product-name">Hibiscus Face Oil</h5>
+                        <p class="product-sub">Vitamin E + Jojoba Oil</p>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-auto">
+                        <span class="price">$55.00</span>
+                        <button class="btn-cart"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-4 col-xl-3">
+                <div class="product-card">
+                    <span class="badge-new">Limited</span>
+                    <img src="images/body-mist.jpg" alt="Mist" class="product-img">
+                    <div>
+                        <h5 class="product-name">Mineral Cloud Mist</h5>
+                        <p class="product-sub">Sea Kelp + Hyaluronic</p>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center mt-auto">
+                        <span class="price">$34.00</span>
+                        <button class="btn-cart"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

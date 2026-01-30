@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Rituals | Glowdia</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Montserrat:wght@300;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --glow-sage: #a672a3;
+            --glow-cream: #f4e3ea;
+            --glow-dark: #a77da4;
+            --glow-olive: #1b0918;
+        }
+
+        body { 
+            background-color: var(--glow-cream) !important; 
+            font-family: 'Montserrat', sans-serif;
+            color: var(--glow-dark);
+            padding: 40px;
+            margin: 0;
+        }
+
+        .font-serif { font-family: 'Cormorant Garamond', serif; }
+
+        /* Ritual Header */
+        .ritual-header {
+            max-width: 800px;
+            margin-bottom: 60px;
+        }
+
+        /* Ritual Card */
+        .ritual-card {
+            background: rgb(242, 239, 239);
+            border-radius: 40px;
+            overflow: hidden;
+            border: none;
+            transition: transform 0.4s ease;
+            height: 100%;
+        }
+
+        .ritual-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .ritual-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .ritual-content {
+            padding: 35px;
+        }
+
+        .step-number {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 1.5rem;
+            color: var(--glow-sage);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Routine Section */
+        .routine-box {
+            background: #f5f0f3;
+            border-radius: 40px;
+            padding: 50px;
+            margin-top: 60px;
+        }
+
+        .ritual-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            background: var(--glow-sage);
+            color: rgb(195, 109, 178);
+            border-radius: 50px;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container-fluid">
+        <header class="ritual-header">
+            <p class="font-serif fst-italic mb-2" style="font-size: 1.2rem;"> THE ART OF SLOW LIVING</p>
+            <h1 class="font-serif display-3">Skin Rituals</h1>
+            <p class="text-muted lead">Transform your daily routine into a mindful ceremony with our guided botanical steps.</p>
+        </header>
+
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="ritual-card shadow-sm">
+                    <img src="images/foundation.jpg" class="ritual-img" alt="Morning Glow">
+                    <div class="ritual-content">
+                        <span class="ritual-badge">Morning</span>
+                        <span class="step-number">01. The Sunrise Awakening</span>
+                        <h3 class="font-serif mb-3">The Dewy Foundation</h3>
+                        <p class="text-muted small mb-4">Focus on hydration and protection. Start with a cool water rinse followed by the Vitamin C Elixir to brighten the complexion for the day ahead.</p>
+                        <a href="#" class="text-dark fw-bold small text-decoration-none">Read Full Guide <i class="fas fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="ritual-card shadow-sm">
+                    <img src="images/night-cream.jpg" class="ritual-img" alt="Night Repair">
+                    <div class="ritual-content">
+                        <span class="ritual-badge" style="background: var(--glow-dark);">Evening</span>
+                        <span class="step-number">02. The Twilight Recovery</span>
+                        <h3 class="font-serif mb-3">Deep Cellular Repair</h3>
+                        <p class="text-muted small mb-4">As the world quiets down, your skin begins its repair cycle. Use our Night Cream and Face Oil to lock in moisture and stimulate renewal.</p>
+                        <a href="#" class="text-dark fw-bold small text-decoration-none">Read Full Guide <i class="fas fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="routine-box">
+            <div class="row align-items-center">
+                <div class="col-md-7">
+                    <h2 class="font-serif display-5 mb-3">Weekly Detox Ritual</h2>
+                    <p class="mb-4">Once a week, give your skin a reset. This ritual includes our Hibiscus Clay Mask and a 10-minute facial massage to improve circulation.</p>
+                    <div class="d-flex gap-4">
+                        <div>
+                            <h4 class="font-serif mb-0">10 Min</h4>
+                            <small class="text-muted">Massage</small>
+                        </div>
+                        <div>
+                            <h4 class="font-serif mb-0">Once</h4>
+                            <small class="text-muted">Per Week</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5 text-end d-none d-md-block">
+                    <i class="fas fa-spa fa-10x" style="color: var(--glow-sage); opacity: 0.2;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

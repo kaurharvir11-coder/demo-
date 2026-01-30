@@ -1,0 +1,291 @@
+:root {
+    --brand-bg: #b17c87;
+    --brand-wine: #825272;
+    --brand-rose: #b0475e;
+    --sidebar-width: 260px;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    background-color: var(--brand-bg);
+    color: var(--brand-wine);
+}
+
+/* 1. Prevent the page from growing past the screen */
+html, body {
+  height: 100vh;
+  margin: 0;
+  overflow-x: hidden; /*Removes the scrollbar */
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow-y: auto; /* Allows only the content area to scroll */
+}
+
+/* 2. Setup your main layout wrapper */
+.dashboard-wrapper {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* 3. Make the right-side content area flexible */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow: hidden; /* Keeps things inside */
+}
+
+/* 4. The Magic Trick: Force images to shrink instead of push the page down */
+img {
+  max-height: 100%; 
+  max-width: 100%;
+  object-fit: contain; /* This ensures images keep their shape while shrinking */
+}
+.font-serif { font-family: 'Cormorant Garamond', serif; }
+
+/* Dashboard Layout */
+.dashboard-wrapper {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+    width: var(--sidebar-width);
+    background: white;
+    border-right: 1px solid #fecdd3;
+    display: flex;
+    flex-direction: column;
+    padding: 40px 0;
+}
+
+.sidebar-brand {
+    font-size: 3rem; /* Increase this number to make it bigger (e.g., 2.5rem or 32px) */
+    font-weight: 800;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 50px;
+    letter-spacing: 3px;
+    color: var(--brand-wine);
+}
+
+.nav-link {
+    color: var(--brand-wine) !important;
+    padding: 15px 30px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-left: 4px solid transparent;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.nav-link i { width: 25px; margin-right: 10px; }
+
+.nav-link:hover {
+    background: var(--brand-bg);
+    border-left: 4px solid var(--brand-rose);
+    color: var(--brand-rose) !important;
+}
+
+/* Main Viewport */
+.content-viewport {
+    flex: 1;
+    border: none;
+    height: 100vh;
+}
+
+/* Common Page Styles (For sub-pages) */
+.page-container {
+    padding: 40px;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.premium-card {
+    background: white;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(74, 4, 29, 0.05);
+}
+
+
+:root {
+    --glow-bg: #F2F2EE; /* Light cream/grey bg from image */
+    --glow-sage: #6B705C; /* Olive green */
+    --glow-dark: #1A1A1A;
+}
+
+.hero-title {
+    font-size: 2 rem;
+    font-weight: 200;
+    line-height: 1.0;
+    color: var(--glow-dark);
+}
+
+.btn-glow {
+    background: var(--glow-dark);
+    color: white;
+    border-radius: 50px;
+    padding: 12px 35px;
+    border: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-glow:hover {
+    background: var(--glow-sage);
+    color: white;
+}
+
+.img-bento-large {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.img-bento-small {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.tagline {
+    font-weight: 600;
+    text-transform: italic;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+
+ 
+body { background: var(--glow-cream); padding: 40px; color: var(--glow-dark); }
+        
+        /* Category Pills */
+.filter-pill {
+    padding: 8px 20px;
+    border-radius: 50px;
+    border: 1px solid #e0e0da;
+    background: white;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+    color: var(--glow-dark);
+}
+.filter-pill.active, .filter-pill:hover {
+    background: var(--glow-sage);
+    color: white;
+    border-color: var(--glow-sage);
+}
+
+/* Product Cards */
+.shop-card {
+    background: white;
+    border-radius: 25px;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    height: 100%;
+    border: none;
+}
+.shop-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(107, 112, 92, 0.1);
+}
+
+.product-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: rgba(163, 173, 140, 0.2);
+    color: var(--glow-sage);
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.shop-img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.btn-add {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--glow-dark);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    transition: 0.3s;
+}
+.btn-add:hover { background: var(--glow-sage); }
+
+.skincare-footer {
+    background-color: #fcfaf8; /* Soft cream/nude background */
+    color: #4a4a4a;
+    padding: 50px 20px 20px 20px;
+    margin-top: auto; /* Pushes footer to bottom if content is short */
+    border-top: 1px solid #eee;
+    font-size: 0.85rem;
+}
+
+.footer-logo {
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #2c2c2c;
+}
+
+.footer-link {
+    text-decoration: none;
+    color: #7a7a7a;
+    display: block;
+    margin-bottom: 8px;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #c4a484; /* Soft gold/tan hover color */
+}
+
+.footer-text {
+    line-height: 1.6;
+    color: #7a7a7a;
+}
+
+.footer-bottom {
+    border-top: 1px solid #f0efed;
+    padding-top: 20px;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    color: #b5b5b5;
+}
+
+.social-icons span {
+    margin-left: 15px;
+    cursor: pointer;
+    font-weight: 600;
+}
+  

@@ -1,0 +1,144 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { background-color: var(--glow-bg); padding: 50px; }
+       
+        :root {
+            --glow-sage: #e0e5cd;
+            --glow-cream: #d3c9d3;
+            --glow-dark: #3e0a33;
+            --glow-olive: #c13e49;
+        }
+
+        body { 
+            background-color: var(--glow-cream) !important; 
+            font-family: 'Montserrat', sans-serif;
+            color: var(--glow-dark);
+            padding: 50px;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        .font-serif { font-family: 'Cormorant Garamond', serif; }
+
+        /* Hero Text Styles */
+        .tagline {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-weight: 500;
+            font-size: 1.2rem;
+            color: var(--glow-dark);
+            margin-bottom: 1rem;
+        }
+
+        .hero-title {
+            font-size: 2rem;
+            line-height: 1.2;
+            font-weight: 800;
+            margin-bottom: 2rem;
+        }
+
+        .hero-description {
+            font-size: 2rem ;
+            color: #2b0a2a;
+            max-width: 450px;
+            margin-bottom: 3rem;
+            line-height: 1.6;
+        }
+
+        .btn-glow {
+            background: var(--glow-dark);
+            color: rgb(196, 190, 190);
+            border-radius: 50px;
+            padding: 12px 30px;
+            border: none;
+            font-size: 16px;
+            font-weight: 500;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-glow:hover {
+            background: var(--glow-sage);
+            transform: translateY(-2px);
+        }
+
+        /* Bento Grid Layout */
+        .img-main {
+            max-width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 40px;
+            background-color: var(--glow-olive);
+        }
+
+        .img-side {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 40px;
+        }
+
+        .feature-box {
+            margin-top: 80px;
+            padding-top: 40px;
+            border-top: 1px solid #d1d1ca;
+        }
+
+        .feature-text {
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+    
+    </style>
+</head>
+<body>
+
+    <div class="container-fluid">
+        <div class="row align-items-center g-5">
+            
+            <div class="col-lg-5">
+                <p class="tagline mb-3">From earth, with care</p>
+                <h1 class="hero-title mb-4">Pure Ingredients for Radiant Skin Everyday</h1>
+                <p class="text-muted mb-5 pe-5">Discover dermatologist-approved botanical skincare made with organic ingredients. Natural products for professional results at home.</p>
+                <button class="btn-glow">Shop Now</button>
+            </div>
+
+            <div class="col-lg-4">
+                <img src="images/model.jpg" class="img-bento-large shadow-sm" alt="Skin Care Model">
+            </div>
+
+            <div class="col-lg-3">
+                <div class="d-flex flex-column gap-4">
+                    <img src="images/product.jpg" class="img-bento-small shadow-sm" alt="Product">
+                    <img src="images/skincare.jpg" class="img-bento-small shadow-sm" alt="Model Detail">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="row mt-5 pt-5 border-top">
+            <div class="col-md-4 text-center">
+                <h4 class="fw-bold">100% Organic</h4>
+                <p class="small text-muted">Pure extracts from the finest sources.</p>
+            </div>
+            <div class="col-md-4 text-center">
+                <h4 class="fw-bold">Cruelty Free</h4>
+                <p class="small text-muted">Never tested on animals, ever.</p>
+            </div>
+            <div class="col-md-4 text-center">
+                <h4 class="fw-bold">Free Shipping</h4>
+                <p class="small text-muted">On all orders over $50.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
